@@ -1,7 +1,7 @@
 # Awesome Code Films
 
 收集值得停下来逐帧看的短片。每个条目给一个具体的学习入口，能找到源码时直接指向镜头文件。<br>
-A collection of films made with code, shot studies and prompts.
+A collection of films made with code, shot studies and small, runnable experiments.
 
 [有源码的作品](#有源码的作品)　·　[原片拆解](#原片拆解)　·　[动手做](#动手做)　·　[提交作品](CONTRIBUTING.md)
 
@@ -37,6 +37,8 @@ A collection of films made with code, shot studies and prompts.
   回看开场、五个圆及结尾的路径，拆解如何安排字、图、停顿。
 - [《一只虾逃出了中国美术史》](https://www.bilibili.com/video/BV19amZzpEN6/) · 第零帧Dilingzhen　[45 秒里的动作接力](studies/shrimp.md)<br>
   一次夹取，几次逃脱。观察刺绣、皮影、剪纸与画卷交界处的动作。
+- [The Longest Second](https://claude.ai/artifact/Nt5GbWMBecG8HA28Xw5qTD) · Jay Patel　[作者的提示词](https://x.com/jayypatel18/status/2127042943806841199) · [Dzy 双语版](https://the-longest-second.upliftingboar1.chatgpt.site/) · [两只钟的拆解](studies/longest-second.md)<br>
+  第一个词元已经回到手机，影片为什么还留了将近 48 秒？
 - [《你问 AI 一句话之后的 3 秒钟》](https://www.douyin.com/video/7690854378357509403) · 科了个喵　[一只走得很慢的钟](prompts/second.md)<br>
   三秒是故事里的时间，两分多钟是观看用的时间。两只钟怎么对齐？
 - [《按下发送后的 1 秒，你的问题走了多远》](https://www.douyin.com/video/7715224234272435051)　[把一秒放大](prompts/second.md)<br>
@@ -46,6 +48,7 @@ A collection of films made with code, shot studies and prompts.
 
 | 想练什么 | 入口 | 产出 |
 | --- | --- | --- |
+| 读懂两种时间 | [两只钟](examples/two-clocks/) | 可离线拖动的时间图，附 SVG 和生成脚本 |
 | 把一个瞬间拉长 | [一条消息的旅程](prompts/second.md) | 15 秒原创镜头提示词和验收条件 |
 
 ### 继续找作品
