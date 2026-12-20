@@ -1,0 +1,14 @@
+name: Check collection
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  local-links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 tools/check.py
