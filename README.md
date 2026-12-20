@@ -37,6 +37,8 @@ A collection of films made with code, shot studies and prompts.
   回看开场、五个圆及结尾的路径，拆解如何安排字、图、停顿。
 - [《一只虾逃出了中国美术史》](https://www.bilibili.com/video/BV19amZzpEN6/) · 第零帧Dilingzhen　[45 秒里的动作接力](studies/shrimp.md)<br>
   一次夹取，几次逃脱。观察刺绣、皮影、剪纸与画卷交界处的动作。
+- [《你问 AI 一句话之后的 3 秒钟》](https://www.douyin.com/video/7690854378357509403) · 科了个喵　[一只走得很慢的钟](prompts/second.md)<br>
+  三秒是故事里的时间，两分多钟是观看用的时间。两只钟怎么对齐？
 - [《按下发送后的 1 秒，你的问题走了多远》](https://www.douyin.com/video/7715224234272435051)　[把一秒放大](prompts/second.md)<br>
   从作品公开文案提取命题。练习提供另写的分镜与提示词，未核实原始提示词。
 
